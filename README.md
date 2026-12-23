@@ -19,7 +19,7 @@ Other operating systems may work but have not been fully tested.
 2. Clone the repository or download.
 
     ```bat
-    git clone https://github.com
+    git clone https://github.com/integersys/Google-Image-Scraper-Revised.git
     cd Google-Image-Scraper-Revised
     ```
 
